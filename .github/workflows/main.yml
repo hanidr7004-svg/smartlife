@@ -1,4 +1,4 @@
-name: smartlife
+name: SMART_LIFE_URL
 
 on:
   workflow_dispatch: # 클릭해서 실행하는 기능
